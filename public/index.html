@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><title>Armadio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f2d987">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self' blob: data:; worker-src 'self' blob:">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Armadio"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icona-180.png"><link rel="icon" href="icona-180.png"><link rel="stylesheet" href="stile.css"></head>
+<body><main id="vista"></main>
+<nav aria-label="Sezioni"><button data-v="vestimi">Vestimi</button><button data-v="armadio">Armadio</button><button data-v="salvati">Salvati</button><button data-v="tendenze">Tendenze</button><button data-v="io">Io</button></nav>
+<input type="file" id="foto" accept="image/*" multiple hidden><input type="file" id="fotomia" accept="image/*" hidden><input type="file" id="copia" accept=".json,application/json" hidden>
+<div id="foglio" hidden></div><div id="avviso" role="status" aria-live="polite"></div><script type="module" src="app.js"></script></body></html>
